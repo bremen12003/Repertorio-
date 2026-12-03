@@ -1,18 +1,10 @@
 {
-  "name": "repertorio",
+  "name": "repertorio-versatilidad-musical",
   "version": "1.0.0",
-  "private": true,
-  "scripts": {
-    "build": "npx cap sync android",
-    "sync": "npx cap sync"
-  },
+  "description": "Repertorio - Versatilidad Musical",
   "dependencies": {
-    "@capacitor/android": "^6.0.0",
-    "@capacitor/app": "^6.0.0",
-    "@capacitor/cli": "^6.0.0",
-    "@capacitor/core": "^6.0.0",
-    "@capacitor/haptics": "^6.0.0",
-    "@capacitor/keyboard": "^6.0.0",
-    "@capacitor/status-bar": "^6.0.0"
+    "@capacitor/core": "^8.5.0",
+    "@capacitor/cli": "^8.5.0",
+    "@capacitor/android": "^8.5.0"
   }
 }
