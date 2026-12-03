@@ -1,0 +1,11 @@
+{
+  "appId": "com.versatilidadmusical.repertorio",
+  "appName": "Repertorio",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
